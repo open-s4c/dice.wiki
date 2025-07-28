@@ -1,8 +1,9 @@
-# Dice Benchmarks
+## Environment
 
 - Host: dbdell
 - Date: 2025-06-12
 - Tag:  0b97d20
+
 > Linux dbdell 6.11.0-26-generic #26-Ubuntu SMP PREEMPT_DYNAMIC Sat Apr 12 11:25:41 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
 
 
@@ -22,5 +23,3 @@
 | .core |  10.000 | 28214336 | 28214336 |
 | .intercept |  10.000 | 10785081 | 10785081 |
 | .self |  10.000 | 5880476 | 5880476 |
-| .bundle |  10.000 | 27652334 | 27652334 |
-| .fastch |  10.000 | 5938133 | 5938133 |
