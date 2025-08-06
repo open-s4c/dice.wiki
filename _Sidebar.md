@@ -8,3 +8,5 @@
 ### Host mini
 - [2025-06-13](bench-mini-2025-06-13)
 
+### Host dilenovo
+- [2025-08-06](bench-dilenovo-2025-08-06)
