@@ -1,0 +1,4 @@
+variant, nthreads, count, time_s
+.micro,1,1000000000,5.62
+.micro2,1,1000000000,5.29
+.micro3,1,1000000000,5.60
